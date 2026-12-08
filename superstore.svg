@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="rd-icon-spotter" viewBox="0 0 30 30">
+    <rect x="0" y="0" width="14" height="14" rx="3.5" fill="#ebc95f"/>
+    <rect x="16" y="0" width="14" height="14" rx="3.5" fill="#6fa8dc"/>
+    <rect x="0" y="16" width="14" height="14" rx="3.5" fill="#ff4a71"/>
+    <rect x="16" y="16" width="14" height="14" rx="3.5" fill="#5cc0a0"/>
+  </symbol>
+</svg>
