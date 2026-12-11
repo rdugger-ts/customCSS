@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="rd-icon-spotter" viewBox="40 -1 144 144">
+    <rect x="40" y="-1" width="144" height="144" rx="30" fill="#0E0033"/>
+    <g fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt">
+      <g stroke="#7AFF00">
+        <path d="M60 90V97L112 127L164 97V90"/>
+        <path d="M74 82L112 104L150 82"/>
+      </g>
+      <g stroke="#FFFFFF">
+        <path d="M60 51V43L112 13L164 43V51"/>
+        <path d="M60 75V67L112 37L164 67V75"/>
+        <path d="M60 98V91L112 61L164 91V98"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rd-icon-spotter-new" viewBox="40 -1 144 144">
+    <rect x="40" y="-1" width="144" height="144" rx="30" fill="#0E0033"/>
+    <g fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt">
+      <g stroke="#7AFF00">
+        <path d="M60 90V97L112 127L164 97V90"/>
+        <path d="M74 82L112 104L150 82"/>
+      </g>
+      <g stroke="#FFFFFF">
+        <path d="M60 51V43L112 13L164 43V51"/>
+        <path d="M60 75V67L112 37L164 67V75"/>
+        <path d="M60 98V91L112 61L164 91V98"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rd-icon-spotter-viz" viewBox="40 -1 144 144">
+    <rect x="40" y="-1" width="144" height="144" rx="30" fill="#0E0033"/>
+    <g fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt">
+      <g stroke="#7AFF00">
+        <path d="M60 90V97L112 127L164 97V90"/>
+        <path d="M74 82L112 104L150 82"/>
+      </g>
+      <g stroke="#FFFFFF">
+        <path d="M60 51V43L112 13L164 43V51"/>
+        <path d="M60 75V67L112 37L164 67V75"/>
+        <path d="M60 98V91L112 61L164 91V98"/>
+      </g>
+    </g>
+  </symbol>
+  <symbol id="rd-icon-spotter-viz-onboarding" viewBox="40 -1 144 144">
+    <rect x="40" y="-1" width="144" height="144" rx="30" fill="#0E0033"/>
+    <g fill="none" stroke-width="12" stroke-linejoin="round" stroke-linecap="butt">
+      <g stroke="#7AFF00">
+        <path d="M60 90V97L112 127L164 97V90"/>
+        <path d="M74 82L112 104L150 82"/>
+      </g>
+      <g stroke="#FFFFFF">
+        <path d="M60 51V43L112 13L164 43V51"/>
+        <path d="M60 75V67L112 37L164 67V75"/>
+        <path d="M60 98V91L112 61L164 91V98"/>
+      </g>
+    </g>
+  </symbol>
+</svg>
